@@ -14,7 +14,7 @@ def min_sub_array_len(target: int, nums: list[int]) -> int:
             left += 1
 
     # Jika min_len tidak pernah berubah, artinya tidak ada kombinasi yang valid
-    return min_len if min_len != float('inf') else 0
+    return int(min_len) if min_len != float('inf') else 0
 
 
 # Uji Coba:
